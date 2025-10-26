@@ -90,9 +90,9 @@ graph TB
     Response -->|Aggregate| NBD
     NBD -->|Complete| Client
 
-    style Framework fill:#e1f5ff,stroke:#0288d1,stroke-width:3px
-    style NBD fill:#fff3e0,stroke:#f57c00,stroke-width:2px
-    style Raid fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px
+    style Framework ,stroke:#0288d1,stroke-width:3px
+    style NBD stroke:#f57c00,stroke-width:2px
+    style Raid stroke:#7b1fa2,stroke-width:2px
 ```
 
 ### Framework Architecture
