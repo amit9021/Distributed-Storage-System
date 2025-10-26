@@ -90,7 +90,7 @@ graph TB
     Response -->|Aggregate| NBD
     NBD -->|Complete| Client
 
-    style Framework ,stroke:#0288d1,stroke-width:3px
+    style Framework stroke:#0288d1,stroke-width:3px
     style NBD stroke:#f57c00,stroke-width:2px
     style Raid stroke:#7b1fa2,stroke-width:2px
 ```
