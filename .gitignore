@@ -1,0 +1,278 @@
+# Distributed Storage Framework - .gitignore
+
+################################################################################
+# Build Directories
+################################################################################
+
+# CMake build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+install_manifest.txt
+
+# Make build directories
+bin/
+*.o
+*.out
+*.so
+*.a
+*.dylib
+*.dll
+
+# Framework build artifacts
+framework/bin/
+framework/obj/
+framework/*.o
+framework/*.so
+framework/*.a
+
+# Concrete build artifacts
+concrete/bin/
+concrete/obj/
+concrete/*.o
+concrete/*.so
+concrete/*.a
+
+################################################################################
+# Logs and Runtime Files
+################################################################################
+
+# Log files
+framework/logs/*.log
+*.log
+logs/
+
+# Plugin directory (if dynamically loaded)
+framework/plugin/*.so
+plugin/
+
+################################################################################
+# IDE and Editor Files
+################################################################################
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# CLion / IntelliJ
+.idea/
+cmake-build-*/
+
+# Visual Studio
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+*.suo
+*.user
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Eclipse
+.cproject
+.project
+.settings/
+
+################################################################################
+# Compiler and Debugger
+################################################################################
+
+# Object files
+*.o
+*.obj
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.la
+*.lo
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+
+# Debug files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+
+# Core dumps
+core
+core.*
+*.core
+
+# Valgrind
+*.valgrind
+vgcore.*
+
+# GDB history
+.gdb_history
+
+################################################################################
+# Testing
+################################################################################
+
+# Test results
+test_results/
+Testing/
+*.test
+*.trs
+
+# Coverage reports
+*.gcov
+*.gcda
+*.gcno
+*.info
+coverage/
+*.coverage
+
+################################################################################
+# Documentation Build
+################################################################################
+
+# Doxygen
+html/
+latex/
+docs/html/
+docs/latex/
+Doxyfile.bak
+
+################################################################################
+# System Files
+################################################################################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+.directory
+.Trash-*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+################################################################################
+# Temporary Files
+################################################################################
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# Swap files
+*.swp
+*.swo
+
+################################################################################
+# Package Managers
+################################################################################
+
+# Conan
+conan.lock
+conanbuildinfo.*
+conaninfo.txt
+
+# vcpkg
+vcpkg_installed/
+
+################################################################################
+# Project Specific
+################################################################################
+
+# NBD device files (should not be tracked)
+/dev/nbd*
+
+# Minion storage data
+minion_data/
+*.storage
+
+# Response manager state
+response_state.dat
+
+# Performance profiling
+*.prof
+*.perf
+perf.data*
+callgrind.out.*
+cachegrind.out.*
+
+# Sanitizer reports
+*san.log
+
+################################################################################
+# Archives
+################################################################################
+
+*.zip
+*.tar
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tgz
+*.rar
+*.7z
+
+################################################################################
+# License and Keys (if any)
+################################################################################
+
+# SSH keys
+*.pem
+*.key
+id_rsa*
+
+# Certificates
+*.crt
+*.cer
+
+################################################################################
+# Custom Excludes
+################################################################################
+
+# Add your custom excludes here
+# For example:
+# my_local_config.txt
+# personal_notes.md
